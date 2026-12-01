@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24">
+ <defs>
+  <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#dfe0e1; } .ColorScheme-Background { color:#1b1e20; } .ColorScheme-Highlight { color:#3daee9; } .ColorScheme-PositiveText { color:#27ae60; } .ColorScheme-NegativeText { color:#da4453; } .ColorScheme-NeutralText { color:#f67400; }</style>
+ </defs>
+ <rect class="ColorScheme-Text" x="0.6" y="6.4" width="17.4" height="11.2" rx="4.0" fill="currentColor" opacity=".42"/>
+ <path fill="#30d158" d="M4.60 6.4H12.78V17.60H4.60A4.0 4.0 0 0 1 0.6 13.60V10.40A4.0 4.0 0 0 1 4.60 6.4Z"/><polygon class="ColorScheme-Background" points="19.78,8.00 16.20,12.80 18.76,12.80 18.31,16.00 22.60,10.72 20.04,10.72" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><polygon class="ColorScheme-Text" points="19.78,8.00 16.20,12.80 18.76,12.80 18.31,16.00 22.60,10.72 20.04,10.72" fill="currentColor" stroke="currentColor" stroke-width=".9" stroke-linejoin="round"/>
+</svg>

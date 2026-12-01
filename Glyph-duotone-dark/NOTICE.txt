@@ -1,0 +1,4 @@
+Standalone theme. Contains the Tela circle icon theme by Vince Liu
+(https://github.com/vinceliuice/Tela-circle-icon-theme, GPL-3.0), dark variant fully assembled,
+plus monochrome UI icons from Solar icon set (480 Design, CC BY 4.0) in the 'glyph' folder (see LICENSE-* files).
+Tela icons keep their GPL-3.0 licence; the combined theme is distributed under the same terms.
